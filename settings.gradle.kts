@@ -4,7 +4,7 @@ pluginManagement {
 
 plugins {
     id("org.gradle.toolchains.foojay-resolver-convention") version "1.0.0"
-    id("com.gradle.develocity") version "4.6.1"
+    id("com.gradle.develocity") version "4.6.2"
     id("com.ryandens.temurin-binaries-repository") version "0.9.0"
 }
 

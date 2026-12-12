@@ -15,7 +15,7 @@ jandexPlugin = { module = "com.github.vlsi.jandex:com.github.vlsi.jandex.gradle.
 jlinkPlugin = { module = "com.ryandens.jlink-application:com.ryandens.jlink-application.gradle.plugin", version.ref = "jlink"}
 jlinkJibPlugin = { module = "com.ryandens.jlink-jib:com.ryandens.jlink-jib.gradle.plugin", version.ref = "jlink"}
 jlinkJrePlugin = { module = "com.ryandens.jlink-jre:com.ryandens.jlink-jre.gradle.plugin", version.ref = "jlink"}
-jibPlugin = {module = "com.google.cloud.tools.jib:com.google.cloud.tools.jib.gradle.plugin", version = "3.5.5"}
+jibPlugin = {module = "com.google.cloud.tools.jib:com.google.cloud.tools.jib.gradle.plugin", version = "3.5.6"}
 javaagentTest = { module = "com.ryandens.javaagent-test:com.ryandens.javaagent-test.gradle.plugin", version.ref = "javaagent"}
 javaagentJibPlugin = { module = "com.ryandens.javaagent-jib:com.ryandens.javaagent-jib.gradle.plugin", version.ref = "javaagent"}
 otelAgent = { module = "io.opentelemetry.javaagent:opentelemetry-javaagent", version = "2.34.0"}
